@@ -1,0 +1,5006 @@
+{
+  "model_type": "RandomForestRegressor (scikit-learn Pipeline: imputation + one-hot encoding)",
+  "trained_at": "2026-12-07T18:32:37",
+  "data_hash": "0259dc0e5454cfcde35d6d214e21355a",
+  "dataset_rows": 2966,
+  "train_rows": 2352,
+  "test_rows": 614,
+  "train_period": [
+    "2025-12-01",
+    "2026-09-17"
+  ],
+  "test_period": [
+    "2026-09-18",
+    "2026-11-30"
+  ],
+  "features": [
+    "attendance",
+    "previous_day_sales",
+    "previous_week_sales",
+    "month",
+    "day_of_month",
+    "is_weekend",
+    "is_holiday",
+    "has_event",
+    "day_of_week",
+    "food_item",
+    "category",
+    "weather",
+    "special_event"
+  ],
+  "numeric_features": [
+    "attendance",
+    "previous_day_sales",
+    "previous_week_sales",
+    "month",
+    "day_of_month",
+    "is_weekend",
+    "is_holiday",
+    "has_event"
+  ],
+  "categorical_features": [
+    "day_of_week",
+    "food_item",
+    "category",
+    "weather",
+    "special_event"
+  ],
+  "hyperparameters": {
+    "max_depth": 18,
+    "min_samples_leaf": 2,
+    "n_estimators": 200,
+    "random_state": 42
+  },
+  "metrics": {
+    "MAE": 9.74484370450187,
+    "RMSE": 13.768758787007329,
+    "R2": 0.9151663364769876,
+    "baseline_MAE": 31.60586319218241,
+    "baseline_RMSE": 44.45573870247869,
+    "baseline_R2": 0.11562939021949459,
+    "MAPE_%": 10.38762175128613
+  },
+  "feature_importance": {
+    "previous_week_sales": 0.6735420344261094,
+    "attendance": 0.19052515325128316,
+    "previous_day_sales": 0.07900144822382543,
+    "food_item": 0.01994857750452803,
+    "is_holiday": 0.011381518566970141,
+    "category": 0.009047089760583396,
+    "day_of_month": 0.005435065837900403,
+    "month": 0.003449753373149773,
+    "weather": 0.0028534090663603568,
+    "day_of_week": 0.002402052301105264,
+    "special_event": 0.0014632371152782163,
+    "has_event": 0.000810497556802764,
+    "is_weekend": 0.0001401630161036814
+  },
+  "residual_sd_by_item": {
+    "Chapati": 8.992545498453836,
+    "Chicken Biryani": 11.969792165756408,
+    "Coffee": 15.115771947291659,
+    "Dosa": 10.872220836667587,
+    "Idli": 9.552454473724934,
+    "Parotta": 8.409628557589267,
+    "Samosa": 10.105060290388451,
+    "Sandwich": 9.014778568525797,
+    "Tea": 22.0266465494136,
+    "Veg Meals": 15.50173594815996,
+    "Fried Rice": 8.434051170450092,
+    "Veg Biryani": 6.853440301743075
+  },
+  "test_predictions": [
+    {
+      "date": "2026-09-18",
+      "food_item": "Chapati",
+      "actual": 73.0,
+      "predicted": 83.02,
+      "quantity_prepared": 90,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Chicken Biryani",
+      "actual": 109.0,
+      "predicted": 107.88,
+      "quantity_prepared": 109,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Coffee",
+      "actual": 96.0,
+      "predicted": 141.34,
+      "quantity_prepared": 145,
+      "leftover_quantity": 49
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Dosa",
+      "actual": 87.0,
+      "predicted": 93.15,
+      "quantity_prepared": 114,
+      "leftover_quantity": 27
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Idli",
+      "actual": 106.0,
+      "predicted": 110.92,
+      "quantity_prepared": 106,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Parotta",
+      "actual": 76.0,
+      "predicted": 87.13,
+      "quantity_prepared": 93,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Samosa",
+      "actual": 103.0,
+      "predicted": 100.36,
+      "quantity_prepared": 103,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Sandwich",
+      "actual": 74.0,
+      "predicted": 73.67,
+      "quantity_prepared": 77,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Tea",
+      "actual": 134.0,
+      "predicted": 185.04,
+      "quantity_prepared": 208,
+      "leftover_quantity": 74
+    },
+    {
+      "date": "2026-09-18",
+      "food_item": "Veg Meals",
+      "actual": 129.0,
+      "predicted": 142.81,
+      "quantity_prepared": 157,
+      "leftover_quantity": 28
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Chapati",
+      "actual": 53.0,
+      "predicted": 42.24,
+      "quantity_prepared": 84,
+      "leftover_quantity": 31
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Chicken Biryani",
+      "actual": 83.0,
+      "predicted": 60.9,
+      "quantity_prepared": 111,
+      "leftover_quantity": 28
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Coffee",
+      "actual": 61.0,
+      "predicted": 80.63,
+      "quantity_prepared": 176,
+      "leftover_quantity": 115
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Dosa",
+      "actual": 46.0,
+      "predicted": 52.2,
+      "quantity_prepared": 114,
+      "leftover_quantity": 68
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Fried Rice",
+      "actual": 38.0,
+      "predicted": 39.1,
+      "quantity_prepared": 59,
+      "leftover_quantity": 21
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Idli",
+      "actual": 52.0,
+      "predicted": 52.52,
+      "quantity_prepared": 122,
+      "leftover_quantity": 70
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Samosa",
+      "actual": 50.0,
+      "predicted": 52.37,
+      "quantity_prepared": 101,
+      "leftover_quantity": 51
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Tea",
+      "actual": 117.0,
+      "predicted": 103.06,
+      "quantity_prepared": 210,
+      "leftover_quantity": 93
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Veg Biryani",
+      "actual": 28.0,
+      "predicted": 37.4,
+      "quantity_prepared": 54,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-09-19",
+      "food_item": "Veg Meals",
+      "actual": 85.0,
+      "predicted": 71.95,
+      "quantity_prepared": 141,
+      "leftover_quantity": 56
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Chapati",
+      "actual": 92.0,
+      "predicted": 90.3,
+      "quantity_prepared": 97,
+      "leftover_quantity": 5
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Chicken Biryani",
+      "actual": 118.0,
+      "predicted": 115.87,
+      "quantity_prepared": 118,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Coffee",
+      "actual": 150.0,
+      "predicted": 138.43,
+      "quantity_prepared": 150,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Dosa",
+      "actual": 93.0,
+      "predicted": 95.37,
+      "quantity_prepared": 93,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Idli",
+      "actual": 116.0,
+      "predicted": 116.68,
+      "quantity_prepared": 119,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Parotta",
+      "actual": 81.0,
+      "predicted": 90.3,
+      "quantity_prepared": 112,
+      "leftover_quantity": 31
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Samosa",
+      "actual": 102.0,
+      "predicted": 110.24,
+      "quantity_prepared": 117,
+      "leftover_quantity": 15
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Sandwich",
+      "actual": 78.0,
+      "predicted": 74.46,
+      "quantity_prepared": 90,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Tea",
+      "actual": 205.0,
+      "predicted": 205.88,
+      "quantity_prepared": 205,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-21",
+      "food_item": "Veg Meals",
+      "actual": 166.0,
+      "predicted": 152.84,
+      "quantity_prepared": 166,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 89.69,
+      "quantity_prepared": 96,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Coffee",
+      "actual": 141.0,
+      "predicted": 137.87,
+      "quantity_prepared": 141,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Dosa",
+      "actual": 103.0,
+      "predicted": 96.59,
+      "quantity_prepared": 104,
+      "leftover_quantity": 1
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Fried Rice",
+      "actual": 66.0,
+      "predicted": 66.45,
+      "quantity_prepared": 66,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Idli",
+      "actual": 98.0,
+      "predicted": 114.74,
+      "quantity_prepared": 141,
+      "leftover_quantity": 43
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Samosa",
+      "actual": 126.0,
+      "predicted": 101.51,
+      "quantity_prepared": 129,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Sandwich",
+      "actual": 78.0,
+      "predicted": 70.0,
+      "quantity_prepared": 78,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Tea",
+      "actual": 219.0,
+      "predicted": 194.94,
+      "quantity_prepared": 219,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Veg Biryani",
+      "actual": 52.0,
+      "predicted": 52.43,
+      "quantity_prepared": 52,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-22",
+      "food_item": "Veg Meals",
+      "actual": 148.0,
+      "predicted": 144.31,
+      "quantity_prepared": 148,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Chapati",
+      "actual": 90.0,
+      "predicted": 89.61,
+      "quantity_prepared": 98,
+      "leftover_quantity": 8
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Chicken Biryani",
+      "actual": 120.0,
+      "predicted": 118.18,
+      "quantity_prepared": 136,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Coffee",
+      "actual": 159.0,
+      "predicted": 136.36,
+      "quantity_prepared": 159,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Dosa",
+      "actual": 105.0,
+      "predicted": 97.24,
+      "quantity_prepared": 119,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Idli",
+      "actual": 112.0,
+      "predicted": 114.2,
+      "quantity_prepared": 112,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Parotta",
+      "actual": 70.0,
+      "predicted": 87.93,
+      "quantity_prepared": 90,
+      "leftover_quantity": 20
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Samosa",
+      "actual": 77.0,
+      "predicted": 104.31,
+      "quantity_prepared": 114,
+      "leftover_quantity": 37
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Sandwich",
+      "actual": 84.0,
+      "predicted": 69.69,
+      "quantity_prepared": 84,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Tea",
+      "actual": 188.0,
+      "predicted": 204.2,
+      "quantity_prepared": 188,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-23",
+      "food_item": "Veg Meals",
+      "actual": 151.0,
+      "predicted": 150.53,
+      "quantity_prepared": 151,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Chapati",
+      "actual": 91.0,
+      "predicted": 88.62,
+      "quantity_prepared": 106,
+      "leftover_quantity": 15
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Coffee",
+      "actual": 137.0,
+      "predicted": 142.56,
+      "quantity_prepared": 137,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Dosa",
+      "actual": 87.0,
+      "predicted": 98.15,
+      "quantity_prepared": 106,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Fried Rice",
+      "actual": 60.0,
+      "predicted": 68.28,
+      "quantity_prepared": 60,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Idli",
+      "actual": 104.0,
+      "predicted": 110.83,
+      "quantity_prepared": 114,
+      "leftover_quantity": 10
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Samosa",
+      "actual": 110.0,
+      "predicted": 102.14,
+      "quantity_prepared": 110,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Sandwich",
+      "actual": 90.0,
+      "predicted": 68.2,
+      "quantity_prepared": 101,
+      "leftover_quantity": 11
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Tea",
+      "actual": 223.0,
+      "predicted": 199.07,
+      "quantity_prepared": 223,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Veg Biryani",
+      "actual": 58.0,
+      "predicted": 61.65,
+      "quantity_prepared": 69,
+      "leftover_quantity": 11
+    },
+    {
+      "date": "2026-09-24",
+      "food_item": "Veg Meals",
+      "actual": 159.0,
+      "predicted": 148.31,
+      "quantity_prepared": 191,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Chapati",
+      "actual": 91.0,
+      "predicted": 86.05,
+      "quantity_prepared": 91,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Chicken Biryani",
+      "actual": 118.0,
+      "predicted": 121.54,
+      "quantity_prepared": 118,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Coffee",
+      "actual": 143.0,
+      "predicted": 140.55,
+      "quantity_prepared": 167,
+      "leftover_quantity": 24
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Dosa",
+      "actual": 100.0,
+      "predicted": 98.07,
+      "quantity_prepared": 105,
+      "leftover_quantity": 5
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Idli",
+      "actual": 115.0,
+      "predicted": 108.89,
+      "quantity_prepared": 115,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Parotta",
+      "actual": 92.0,
+      "predicted": 84.07,
+      "quantity_prepared": 99,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Samosa",
+      "actual": 107.0,
+      "predicted": 105.61,
+      "quantity_prepared": 114,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Sandwich",
+      "actual": 65.0,
+      "predicted": 69.14,
+      "quantity_prepared": 111,
+      "leftover_quantity": 46
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Tea",
+      "actual": 205.0,
+      "predicted": 202.77,
+      "quantity_prepared": 212,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-09-25",
+      "food_item": "Veg Meals",
+      "actual": 131.0,
+      "predicted": 144.53,
+      "quantity_prepared": 166,
+      "leftover_quantity": 35
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Chapati",
+      "actual": 47.0,
+      "predicted": 50.43,
+      "quantity_prepared": 109,
+      "leftover_quantity": 62
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Chicken Biryani",
+      "actual": 71.0,
+      "predicted": 70.25,
+      "quantity_prepared": 122,
+      "leftover_quantity": 51
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Coffee",
+      "actual": 76.0,
+      "predicted": 81.21,
+      "quantity_prepared": 141,
+      "leftover_quantity": 65
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Dosa",
+      "actual": 45.0,
+      "predicted": 54.25,
+      "quantity_prepared": 116,
+      "leftover_quantity": 71
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Fried Rice",
+      "actual": 41.0,
+      "predicted": 38.26,
+      "quantity_prepared": 73,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Idli",
+      "actual": 56.0,
+      "predicted": 57.36,
+      "quantity_prepared": 122,
+      "leftover_quantity": 66
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Samosa",
+      "actual": 57.0,
+      "predicted": 53.23,
+      "quantity_prepared": 125,
+      "leftover_quantity": 68
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Tea",
+      "actual": 97.0,
+      "predicted": 107.92,
+      "quantity_prepared": 237,
+      "leftover_quantity": 140
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Veg Biryani",
+      "actual": 28.0,
+      "predicted": 36.87,
+      "quantity_prepared": 60,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-09-26",
+      "food_item": "Veg Meals",
+      "actual": 87.0,
+      "predicted": 77.52,
+      "quantity_prepared": 177,
+      "leftover_quantity": 90
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Chapati",
+      "actual": 89.0,
+      "predicted": 78.95,
+      "quantity_prepared": 89,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Chicken Biryani",
+      "actual": 124.0,
+      "predicted": 119.02,
+      "quantity_prepared": 124,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Coffee",
+      "actual": 163.0,
+      "predicted": 139.64,
+      "quantity_prepared": 163,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Dosa",
+      "actual": 85.0,
+      "predicted": 94.81,
+      "quantity_prepared": 109,
+      "leftover_quantity": 24
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Idli",
+      "actual": 99.0,
+      "predicted": 107.6,
+      "quantity_prepared": 113,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Parotta",
+      "actual": 67.0,
+      "predicted": 77.27,
+      "quantity_prepared": 87,
+      "leftover_quantity": 20
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Samosa",
+      "actual": 107.0,
+      "predicted": 105.33,
+      "quantity_prepared": 107,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Sandwich",
+      "actual": 65.0,
+      "predicted": 67.55,
+      "quantity_prepared": 94,
+      "leftover_quantity": 29
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Tea",
+      "actual": 226.0,
+      "predicted": 201.44,
+      "quantity_prepared": 226,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-28",
+      "food_item": "Veg Meals",
+      "actual": 140.0,
+      "predicted": 157.81,
+      "quantity_prepared": 154,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Chapati",
+      "actual": 105.0,
+      "predicted": 92.57,
+      "quantity_prepared": 105,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Coffee",
+      "actual": 167.0,
+      "predicted": 150.92,
+      "quantity_prepared": 181,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Dosa",
+      "actual": 124.0,
+      "predicted": 105.38,
+      "quantity_prepared": 124,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Fried Rice",
+      "actual": 87.0,
+      "predicted": 70.88,
+      "quantity_prepared": 87,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Idli",
+      "actual": 133.0,
+      "predicted": 118.0,
+      "quantity_prepared": 152,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Samosa",
+      "actual": 115.0,
+      "predicted": 115.88,
+      "quantity_prepared": 143,
+      "leftover_quantity": 28
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Sandwich",
+      "actual": 95.0,
+      "predicted": 68.5,
+      "quantity_prepared": 97,
+      "leftover_quantity": 2
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Tea",
+      "actual": 235.0,
+      "predicted": 208.13,
+      "quantity_prepared": 235,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Veg Biryani",
+      "actual": 67.0,
+      "predicted": 52.86,
+      "quantity_prepared": 67,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-29",
+      "food_item": "Veg Meals",
+      "actual": 166.0,
+      "predicted": 149.17,
+      "quantity_prepared": 166,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Chapati",
+      "actual": 109.0,
+      "predicted": 90.62,
+      "quantity_prepared": 125,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Chicken Biryani",
+      "actual": 142.0,
+      "predicted": 125.26,
+      "quantity_prepared": 142,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Coffee",
+      "actual": 152.0,
+      "predicted": 162.91,
+      "quantity_prepared": 192,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Dosa",
+      "actual": 117.0,
+      "predicted": 100.88,
+      "quantity_prepared": 147,
+      "leftover_quantity": 30
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Idli",
+      "actual": 134.0,
+      "predicted": 113.18,
+      "quantity_prepared": 134,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Parotta",
+      "actual": 100.0,
+      "predicted": 87.55,
+      "quantity_prepared": 104,
+      "leftover_quantity": 4
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Samosa",
+      "actual": 104.0,
+      "predicted": 109.35,
+      "quantity_prepared": 104,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Sandwich",
+      "actual": 80.0,
+      "predicted": 67.11,
+      "quantity_prepared": 125,
+      "leftover_quantity": 45
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Tea",
+      "actual": 274.0,
+      "predicted": 207.13,
+      "quantity_prepared": 309,
+      "leftover_quantity": 35
+    },
+    {
+      "date": "2026-09-30",
+      "food_item": "Veg Meals",
+      "actual": 177.0,
+      "predicted": 143.68,
+      "quantity_prepared": 203,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Chapati",
+      "actual": 89.0,
+      "predicted": 89.42,
+      "quantity_prepared": 119,
+      "leftover_quantity": 30
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Coffee",
+      "actual": 159.0,
+      "predicted": 154.0,
+      "quantity_prepared": 189,
+      "leftover_quantity": 30
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Dosa",
+      "actual": 100.0,
+      "predicted": 95.84,
+      "quantity_prepared": 100,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Fried Rice",
+      "actual": 80.0,
+      "predicted": 71.2,
+      "quantity_prepared": 80,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Idli",
+      "actual": 125.0,
+      "predicted": 118.11,
+      "quantity_prepared": 128,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Samosa",
+      "actual": 111.0,
+      "predicted": 103.32,
+      "quantity_prepared": 130,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Sandwich",
+      "actual": 79.0,
+      "predicted": 69.87,
+      "quantity_prepared": 111,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Tea",
+      "actual": 220.0,
+      "predicted": 189.13,
+      "quantity_prepared": 264,
+      "leftover_quantity": 44
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Veg Biryani",
+      "actual": 63.0,
+      "predicted": 64.87,
+      "quantity_prepared": 63,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-01",
+      "food_item": "Veg Meals",
+      "actual": 194.0,
+      "predicted": 153.28,
+      "quantity_prepared": 194,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-02",
+      "food_item": "Coffee",
+      "actual": 28.0,
+      "predicted": 29.44,
+      "quantity_prepared": 47,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-10-02",
+      "food_item": "Dosa",
+      "actual": 17.0,
+      "predicted": 19.29,
+      "quantity_prepared": 35,
+      "leftover_quantity": 18
+    },
+    {
+      "date": "2026-10-02",
+      "food_item": "Idli",
+      "actual": 18.0,
+      "predicted": 21.26,
+      "quantity_prepared": 54,
+      "leftover_quantity": 36
+    },
+    {
+      "date": "2026-10-02",
+      "food_item": "Samosa",
+      "actual": 18.0,
+      "predicted": 19.84,
+      "quantity_prepared": 48,
+      "leftover_quantity": 30
+    },
+    {
+      "date": "2026-10-02",
+      "food_item": "Tea",
+      "actual": 37.0,
+      "predicted": 33.21,
+      "quantity_prepared": 78,
+      "leftover_quantity": 41
+    },
+    {
+      "date": "2026-10-02",
+      "food_item": "Veg Meals",
+      "actual": 29.0,
+      "predicted": 28.8,
+      "quantity_prepared": 61,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Chapati",
+      "actual": 36.0,
+      "predicted": 40.18,
+      "quantity_prepared": 119,
+      "leftover_quantity": 83
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Chicken Biryani",
+      "actual": 73.0,
+      "predicted": 63.42,
+      "quantity_prepared": 135,
+      "leftover_quantity": 62
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Coffee",
+      "actual": 89.0,
+      "predicted": 77.87,
+      "quantity_prepared": 160,
+      "leftover_quantity": 71
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Dosa",
+      "actual": 38.0,
+      "predicted": 45.05,
+      "quantity_prepared": 108,
+      "leftover_quantity": 70
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Fried Rice",
+      "actual": 37.0,
+      "predicted": 39.53,
+      "quantity_prepared": 72,
+      "leftover_quantity": 35
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Idli",
+      "actual": 49.0,
+      "predicted": 46.6,
+      "quantity_prepared": 121,
+      "leftover_quantity": 72
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Samosa",
+      "actual": 48.0,
+      "predicted": 49.29,
+      "quantity_prepared": 106,
+      "leftover_quantity": 58
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Tea",
+      "actual": 98.0,
+      "predicted": 94.04,
+      "quantity_prepared": 240,
+      "leftover_quantity": 142
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Veg Biryani",
+      "actual": 27.0,
+      "predicted": 29.83,
+      "quantity_prepared": 62,
+      "leftover_quantity": 35
+    },
+    {
+      "date": "2026-10-03",
+      "food_item": "Veg Meals",
+      "actual": 80.0,
+      "predicted": 65.36,
+      "quantity_prepared": 149,
+      "leftover_quantity": 69
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Chapati",
+      "actual": 93.0,
+      "predicted": 86.17,
+      "quantity_prepared": 111,
+      "leftover_quantity": 18
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Chicken Biryani",
+      "actual": 133.0,
+      "predicted": 122.84,
+      "quantity_prepared": 147,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Coffee",
+      "actual": 162.0,
+      "predicted": 141.03,
+      "quantity_prepared": 162,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Dosa",
+      "actual": 94.0,
+      "predicted": 90.43,
+      "quantity_prepared": 94,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Idli",
+      "actual": 93.0,
+      "predicted": 101.33,
+      "quantity_prepared": 132,
+      "leftover_quantity": 39
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Parotta",
+      "actual": 80.0,
+      "predicted": 84.28,
+      "quantity_prepared": 97,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Samosa",
+      "actual": 100.0,
+      "predicted": 98.43,
+      "quantity_prepared": 100,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Sandwich",
+      "actual": 70.0,
+      "predicted": 70.16,
+      "quantity_prepared": 89,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Tea",
+      "actual": 204.0,
+      "predicted": 203.32,
+      "quantity_prepared": 204,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-05",
+      "food_item": "Veg Meals",
+      "actual": 169.0,
+      "predicted": 142.91,
+      "quantity_prepared": 170,
+      "leftover_quantity": 1
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Chapati",
+      "actual": 130.0,
+      "predicted": 115.75,
+      "quantity_prepared": 130,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Coffee",
+      "actual": 177.0,
+      "predicted": 149.57,
+      "quantity_prepared": 177,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Dosa",
+      "actual": 110.0,
+      "predicted": 102.84,
+      "quantity_prepared": 110,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Fried Rice",
+      "actual": 79.0,
+      "predicted": 76.82,
+      "quantity_prepared": 79,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Idli",
+      "actual": 113.0,
+      "predicted": 119.34,
+      "quantity_prepared": 113,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Samosa",
+      "actual": 124.0,
+      "predicted": 107.23,
+      "quantity_prepared": 124,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Sandwich",
+      "actual": 97.0,
+      "predicted": 91.42,
+      "quantity_prepared": 97,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Tea",
+      "actual": 295.0,
+      "predicted": 219.75,
+      "quantity_prepared": 295,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Veg Biryani",
+      "actual": 54.0,
+      "predicted": 54.05,
+      "quantity_prepared": 54,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-06",
+      "food_item": "Veg Meals",
+      "actual": 176.0,
+      "predicted": 153.75,
+      "quantity_prepared": 176,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Chapati",
+      "actual": 100.0,
+      "predicted": 113.69,
+      "quantity_prepared": 100,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Chicken Biryani",
+      "actual": 176.0,
+      "predicted": 143.1,
+      "quantity_prepared": 176,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Coffee",
+      "actual": 166.0,
+      "predicted": 148.23,
+      "quantity_prepared": 166,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Dosa",
+      "actual": 118.0,
+      "predicted": 101.15,
+      "quantity_prepared": 118,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Idli",
+      "actual": 98.0,
+      "predicted": 117.21,
+      "quantity_prepared": 98,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Parotta",
+      "actual": 104.0,
+      "predicted": 116.88,
+      "quantity_prepared": 104,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Samosa",
+      "actual": 121.0,
+      "predicted": 106.28,
+      "quantity_prepared": 121,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Sandwich",
+      "actual": 104.0,
+      "predicted": 89.75,
+      "quantity_prepared": 118,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Tea",
+      "actual": 272.0,
+      "predicted": 235.03,
+      "quantity_prepared": 272,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-07",
+      "food_item": "Veg Meals",
+      "actual": 164.0,
+      "predicted": 158.73,
+      "quantity_prepared": 164,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 81.94,
+      "quantity_prepared": 118,
+      "leftover_quantity": 41
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Coffee",
+      "actual": 143.0,
+      "predicted": 128.78,
+      "quantity_prepared": 143,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Dosa",
+      "actual": 71.0,
+      "predicted": 84.22,
+      "quantity_prepared": 111,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Fried Rice",
+      "actual": 69.0,
+      "predicted": 63.13,
+      "quantity_prepared": 74,
+      "leftover_quantity": 5
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Idli",
+      "actual": 100.0,
+      "predicted": 86.47,
+      "quantity_prepared": 107,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Samosa",
+      "actual": 104.0,
+      "predicted": 87.99,
+      "quantity_prepared": 104,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Sandwich",
+      "actual": 69.0,
+      "predicted": 71.14,
+      "quantity_prepared": 100,
+      "leftover_quantity": 31
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Tea",
+      "actual": 224.0,
+      "predicted": 198.93,
+      "quantity_prepared": 224,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Veg Biryani",
+      "actual": 56.0,
+      "predicted": 44.77,
+      "quantity_prepared": 56,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-08",
+      "food_item": "Veg Meals",
+      "actual": 119.0,
+      "predicted": 130.77,
+      "quantity_prepared": 147,
+      "leftover_quantity": 28
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Chapati",
+      "actual": 65.0,
+      "predicted": 82.64,
+      "quantity_prepared": 115,
+      "leftover_quantity": 50
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Chicken Biryani",
+      "actual": 113.0,
+      "predicted": 124.98,
+      "quantity_prepared": 154,
+      "leftover_quantity": 41
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Coffee",
+      "actual": 150.0,
+      "predicted": 136.46,
+      "quantity_prepared": 169,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Dosa",
+      "actual": 74.0,
+      "predicted": 80.49,
+      "quantity_prepared": 78,
+      "leftover_quantity": 4
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Idli",
+      "actual": 85.0,
+      "predicted": 85.69,
+      "quantity_prepared": 85,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Parotta",
+      "actual": 79.0,
+      "predicted": 79.93,
+      "quantity_prepared": 117,
+      "leftover_quantity": 38
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Samosa",
+      "actual": 93.0,
+      "predicted": 90.75,
+      "quantity_prepared": 106,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Sandwich",
+      "actual": 64.0,
+      "predicted": 67.65,
+      "quantity_prepared": 106,
+      "leftover_quantity": 42
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Tea",
+      "actual": 183.0,
+      "predicted": 200.97,
+      "quantity_prepared": 218,
+      "leftover_quantity": 35
+    },
+    {
+      "date": "2026-10-09",
+      "food_item": "Veg Meals",
+      "actual": 123.0,
+      "predicted": 132.32,
+      "quantity_prepared": 130,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Chapati",
+      "actual": 47.0,
+      "predicted": 40.79,
+      "quantity_prepared": 90,
+      "leftover_quantity": 43
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Chicken Biryani",
+      "actual": 65.0,
+      "predicted": 68.9,
+      "quantity_prepared": 175,
+      "leftover_quantity": 110
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Coffee",
+      "actual": 73.0,
+      "predicted": 80.05,
+      "quantity_prepared": 158,
+      "leftover_quantity": 85
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Dosa",
+      "actual": 46.0,
+      "predicted": 44.3,
+      "quantity_prepared": 106,
+      "leftover_quantity": 60
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Fried Rice",
+      "actual": 36.0,
+      "predicted": 34.87,
+      "quantity_prepared": 81,
+      "leftover_quantity": 45
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Idli",
+      "actual": 52.0,
+      "predicted": 50.88,
+      "quantity_prepared": 121,
+      "leftover_quantity": 69
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Samosa",
+      "actual": 52.0,
+      "predicted": 51.12,
+      "quantity_prepared": 115,
+      "leftover_quantity": 63
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Tea",
+      "actual": 104.0,
+      "predicted": 91.17,
+      "quantity_prepared": 295,
+      "leftover_quantity": 191
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Veg Biryani",
+      "actual": 30.0,
+      "predicted": 33.12,
+      "quantity_prepared": 56,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-10-10",
+      "food_item": "Veg Meals",
+      "actual": 69.0,
+      "predicted": 72.84,
+      "quantity_prepared": 176,
+      "leftover_quantity": 107
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Chapati",
+      "actual": 67.0,
+      "predicted": 80.09,
+      "quantity_prepared": 106,
+      "leftover_quantity": 39
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Chicken Biryani",
+      "actual": 122.0,
+      "predicted": 120.51,
+      "quantity_prepared": 158,
+      "leftover_quantity": 36
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Coffee",
+      "actual": 161.0,
+      "predicted": 160.43,
+      "quantity_prepared": 161,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Dosa",
+      "actual": 99.0,
+      "predicted": 95.15,
+      "quantity_prepared": 113,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Idli",
+      "actual": 97.0,
+      "predicted": 98.39,
+      "quantity_prepared": 97,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Parotta",
+      "actual": 67.0,
+      "predicted": 77.03,
+      "quantity_prepared": 122,
+      "leftover_quantity": 55
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Samosa",
+      "actual": 129.0,
+      "predicted": 107.55,
+      "quantity_prepared": 132,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Sandwich",
+      "actual": 51.0,
+      "predicted": 67.2,
+      "quantity_prepared": 96,
+      "leftover_quantity": 45
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Tea",
+      "actual": 246.0,
+      "predicted": 195.51,
+      "quantity_prepared": 255,
+      "leftover_quantity": 9
+    },
+    {
+      "date": "2026-10-12",
+      "food_item": "Veg Meals",
+      "actual": 115.0,
+      "predicted": 140.52,
+      "quantity_prepared": 146,
+      "leftover_quantity": 31
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Chapati",
+      "actual": 78.0,
+      "predicted": 75.04,
+      "quantity_prepared": 93,
+      "leftover_quantity": 15
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Coffee",
+      "actual": 152.0,
+      "predicted": 153.1,
+      "quantity_prepared": 176,
+      "leftover_quantity": 24
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Dosa",
+      "actual": 86.0,
+      "predicted": 86.31,
+      "quantity_prepared": 112,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Fried Rice",
+      "actual": 66.0,
+      "predicted": 49.85,
+      "quantity_prepared": 88,
+      "leftover_quantity": 22
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Idli",
+      "actual": 102.0,
+      "predicted": 90.16,
+      "quantity_prepared": 119,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Samosa",
+      "actual": 120.0,
+      "predicted": 103.24,
+      "quantity_prepared": 144,
+      "leftover_quantity": 24
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Sandwich",
+      "actual": 74.0,
+      "predicted": 64.11,
+      "quantity_prepared": 87,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Tea",
+      "actual": 213.0,
+      "predicted": 189.69,
+      "quantity_prepared": 273,
+      "leftover_quantity": 60
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Veg Biryani",
+      "actual": 52.0,
+      "predicted": 48.1,
+      "quantity_prepared": 65,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-13",
+      "food_item": "Veg Meals",
+      "actual": 163.0,
+      "predicted": 124.01,
+      "quantity_prepared": 176,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Chapati",
+      "actual": 79.0,
+      "predicted": 86.34,
+      "quantity_prepared": 79,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Chicken Biryani",
+      "actual": 146.0,
+      "predicted": 125.76,
+      "quantity_prepared": 146,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Coffee",
+      "actual": 153.0,
+      "predicted": 165.25,
+      "quantity_prepared": 153,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Dosa",
+      "actual": 93.0,
+      "predicted": 94.97,
+      "quantity_prepared": 93,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Idli",
+      "actual": 100.0,
+      "predicted": 103.39,
+      "quantity_prepared": 113,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Parotta",
+      "actual": 88.0,
+      "predicted": 83.82,
+      "quantity_prepared": 102,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Samosa",
+      "actual": 131.0,
+      "predicted": 106.39,
+      "quantity_prepared": 143,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Sandwich",
+      "actual": 63.0,
+      "predicted": 66.9,
+      "quantity_prepared": 86,
+      "leftover_quantity": 23
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Tea",
+      "actual": 235.0,
+      "predicted": 194.01,
+      "quantity_prepared": 262,
+      "leftover_quantity": 27
+    },
+    {
+      "date": "2026-10-14",
+      "food_item": "Veg Meals",
+      "actual": 157.0,
+      "predicted": 142.45,
+      "quantity_prepared": 161,
+      "leftover_quantity": 4
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Chapati",
+      "actual": 87.0,
+      "predicted": 78.24,
+      "quantity_prepared": 87,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Coffee",
+      "actual": 153.0,
+      "predicted": 152.57,
+      "quantity_prepared": 153,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Dosa",
+      "actual": 81.0,
+      "predicted": 91.4,
+      "quantity_prepared": 81,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Fried Rice",
+      "actual": 77.0,
+      "predicted": 68.02,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Idli",
+      "actual": 119.0,
+      "predicted": 102.67,
+      "quantity_prepared": 121,
+      "leftover_quantity": 2
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Samosa",
+      "actual": 107.0,
+      "predicted": 117.13,
+      "quantity_prepared": 143,
+      "leftover_quantity": 36
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Sandwich",
+      "actual": 74.0,
+      "predicted": 68.57,
+      "quantity_prepared": 81,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Tea",
+      "actual": 198.0,
+      "predicted": 199.32,
+      "quantity_prepared": 227,
+      "leftover_quantity": 29
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Veg Biryani",
+      "actual": 64.0,
+      "predicted": 60.8,
+      "quantity_prepared": 64,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-15",
+      "food_item": "Veg Meals",
+      "actual": 159.0,
+      "predicted": 146.03,
+      "quantity_prepared": 161,
+      "leftover_quantity": 2
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Chapati",
+      "actual": 78.0,
+      "predicted": 74.59,
+      "quantity_prepared": 86,
+      "leftover_quantity": 8
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Chicken Biryani",
+      "actual": 132.0,
+      "predicted": 106.2,
+      "quantity_prepared": 149,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Coffee",
+      "actual": 160.0,
+      "predicted": 156.17,
+      "quantity_prepared": 160,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Dosa",
+      "actual": 83.0,
+      "predicted": 82.4,
+      "quantity_prepared": 102,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Idli",
+      "actual": 105.0,
+      "predicted": 89.18,
+      "quantity_prepared": 131,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Parotta",
+      "actual": 70.0,
+      "predicted": 73.99,
+      "quantity_prepared": 112,
+      "leftover_quantity": 42
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Samosa",
+      "actual": 109.0,
+      "predicted": 103.67,
+      "quantity_prepared": 109,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Sandwich",
+      "actual": 72.0,
+      "predicted": 61.08,
+      "quantity_prepared": 84,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Tea",
+      "actual": 228.0,
+      "predicted": 198.37,
+      "quantity_prepared": 228,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-16",
+      "food_item": "Veg Meals",
+      "actual": 118.0,
+      "predicted": 124.86,
+      "quantity_prepared": 154,
+      "leftover_quantity": 36
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Chapati",
+      "actual": 38.0,
+      "predicted": 39.23,
+      "quantity_prepared": 90,
+      "leftover_quantity": 52
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Chicken Biryani",
+      "actual": 64.0,
+      "predicted": 68.12,
+      "quantity_prepared": 139,
+      "leftover_quantity": 75
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Coffee",
+      "actual": 82.0,
+      "predicted": 80.88,
+      "quantity_prepared": 166,
+      "leftover_quantity": 84
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Dosa",
+      "actual": 39.0,
+      "predicted": 46.2,
+      "quantity_prepared": 112,
+      "leftover_quantity": 73
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Fried Rice",
+      "actual": 35.0,
+      "predicted": 35.25,
+      "quantity_prepared": 67,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Idli",
+      "actual": 56.0,
+      "predicted": 49.15,
+      "quantity_prepared": 109,
+      "leftover_quantity": 53
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Samosa",
+      "actual": 63.0,
+      "predicted": 60.15,
+      "quantity_prepared": 107,
+      "leftover_quantity": 44
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Tea",
+      "actual": 100.0,
+      "predicted": 92.87,
+      "quantity_prepared": 247,
+      "leftover_quantity": 147
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Veg Biryani",
+      "actual": 28.0,
+      "predicted": 29.92,
+      "quantity_prepared": 53,
+      "leftover_quantity": 25
+    },
+    {
+      "date": "2026-10-17",
+      "food_item": "Veg Meals",
+      "actual": 72.0,
+      "predicted": 69.19,
+      "quantity_prepared": 171,
+      "leftover_quantity": 99
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Chapati",
+      "actual": 88.0,
+      "predicted": 85.74,
+      "quantity_prepared": 88,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Chicken Biryani",
+      "actual": 139.0,
+      "predicted": 129.01,
+      "quantity_prepared": 139,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Coffee",
+      "actual": 171.0,
+      "predicted": 176.04,
+      "quantity_prepared": 198,
+      "leftover_quantity": 27
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Dosa",
+      "actual": 105.0,
+      "predicted": 95.83,
+      "quantity_prepared": 105,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Idli",
+      "actual": 121.0,
+      "predicted": 113.24,
+      "quantity_prepared": 124,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Parotta",
+      "actual": 75.0,
+      "predicted": 85.5,
+      "quantity_prepared": 97,
+      "leftover_quantity": 22
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Samosa",
+      "actual": 116.0,
+      "predicted": 129.38,
+      "quantity_prepared": 154,
+      "leftover_quantity": 38
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Sandwich",
+      "actual": 78.0,
+      "predicted": 72.85,
+      "quantity_prepared": 91,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Tea",
+      "actual": 239.0,
+      "predicted": 204.59,
+      "quantity_prepared": 239,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-19",
+      "food_item": "Veg Meals",
+      "actual": 142.0,
+      "predicted": 150.52,
+      "quantity_prepared": 142,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-20",
+      "food_item": "Coffee",
+      "actual": 38.0,
+      "predicted": 27.17,
+      "quantity_prepared": 82,
+      "leftover_quantity": 44
+    },
+    {
+      "date": "2026-10-20",
+      "food_item": "Dosa",
+      "actual": 18.0,
+      "predicted": 17.31,
+      "quantity_prepared": 29,
+      "leftover_quantity": 11
+    },
+    {
+      "date": "2026-10-20",
+      "food_item": "Idli",
+      "actual": 21.0,
+      "predicted": 18.22,
+      "quantity_prepared": 38,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-10-20",
+      "food_item": "Samosa",
+      "actual": 21.0,
+      "predicted": 20.06,
+      "quantity_prepared": 62,
+      "leftover_quantity": 41
+    },
+    {
+      "date": "2026-10-20",
+      "food_item": "Tea",
+      "actual": 43.0,
+      "predicted": 31.67,
+      "quantity_prepared": 104,
+      "leftover_quantity": 61
+    },
+    {
+      "date": "2026-10-20",
+      "food_item": "Veg Meals",
+      "actual": 25.0,
+      "predicted": 24.85,
+      "quantity_prepared": 59,
+      "leftover_quantity": 34
+    },
+    {
+      "date": "2026-10-21",
+      "food_item": "Coffee",
+      "actual": 24.0,
+      "predicted": 24.48,
+      "quantity_prepared": 42,
+      "leftover_quantity": 18
+    },
+    {
+      "date": "2026-10-21",
+      "food_item": "Dosa",
+      "actual": 17.0,
+      "predicted": 16.14,
+      "quantity_prepared": 33,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-10-21",
+      "food_item": "Idli",
+      "actual": 19.0,
+      "predicted": 17.35,
+      "quantity_prepared": 28,
+      "leftover_quantity": 9
+    },
+    {
+      "date": "2026-10-21",
+      "food_item": "Samosa",
+      "actual": 15.0,
+      "predicted": 17.98,
+      "quantity_prepared": 34,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-10-21",
+      "food_item": "Tea",
+      "actual": 35.0,
+      "predicted": 28.67,
+      "quantity_prepared": 51,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-10-21",
+      "food_item": "Veg Meals",
+      "actual": 28.0,
+      "predicted": 21.17,
+      "quantity_prepared": 50,
+      "leftover_quantity": 22
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Chapati",
+      "actual": 76.0,
+      "predicted": 83.66,
+      "quantity_prepared": 85,
+      "leftover_quantity": 9
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Coffee",
+      "actual": 116.0,
+      "predicted": 120.83,
+      "quantity_prepared": 116,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Dosa",
+      "actual": 65.0,
+      "predicted": 35.76,
+      "quantity_prepared": 65,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Fried Rice",
+      "actual": 65.0,
+      "predicted": 64.58,
+      "quantity_prepared": 75,
+      "leftover_quantity": 10
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Idli",
+      "actual": 101.0,
+      "predicted": 85.81,
+      "quantity_prepared": 101,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Samosa",
+      "actual": 99.0,
+      "predicted": 84.9,
+      "quantity_prepared": 99,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Sandwich",
+      "actual": 69.0,
+      "predicted": 69.68,
+      "quantity_prepared": 94,
+      "leftover_quantity": 25
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Tea",
+      "actual": 168.0,
+      "predicted": 165.57,
+      "quantity_prepared": 168,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Veg Biryani",
+      "actual": 49.0,
+      "predicted": 52.88,
+      "quantity_prepared": 49,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-22",
+      "food_item": "Veg Meals",
+      "actual": 121.0,
+      "predicted": 99.86,
+      "quantity_prepared": 121,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Chapati",
+      "actual": 86.0,
+      "predicted": 81.1,
+      "quantity_prepared": 86,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Chicken Biryani",
+      "actual": 130.0,
+      "predicted": 124.97,
+      "quantity_prepared": 130,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Coffee",
+      "actual": 133.0,
+      "predicted": 119.46,
+      "quantity_prepared": 133,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Dosa",
+      "actual": 70.0,
+      "predicted": 65.59,
+      "quantity_prepared": 70,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Idli",
+      "actual": 93.0,
+      "predicted": 85.78,
+      "quantity_prepared": 93,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Parotta",
+      "actual": 83.0,
+      "predicted": 82.76,
+      "quantity_prepared": 107,
+      "leftover_quantity": 24
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Samosa",
+      "actual": 82.0,
+      "predicted": 85.1,
+      "quantity_prepared": 82,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Sandwich",
+      "actual": 76.0,
+      "predicted": 68.65,
+      "quantity_prepared": 82,
+      "leftover_quantity": 6
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Tea",
+      "actual": 162.0,
+      "predicted": 146.15,
+      "quantity_prepared": 162,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-23",
+      "food_item": "Veg Meals",
+      "actual": 97.0,
+      "predicted": 93.47,
+      "quantity_prepared": 97,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Chapati",
+      "actual": 35.0,
+      "predicted": 38.23,
+      "quantity_prepared": 87,
+      "leftover_quantity": 52
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Chicken Biryani",
+      "actual": 62.0,
+      "predicted": 65.76,
+      "quantity_prepared": 153,
+      "leftover_quantity": 91
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Coffee",
+      "actual": 82.0,
+      "predicted": 82.34,
+      "quantity_prepared": 118,
+      "leftover_quantity": 36
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Dosa",
+      "actual": 31.0,
+      "predicted": 44.77,
+      "quantity_prepared": 63,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Fried Rice",
+      "actual": 31.0,
+      "predicted": 31.24,
+      "quantity_prepared": 77,
+      "leftover_quantity": 46
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Idli",
+      "actual": 40.0,
+      "predicted": 46.4,
+      "quantity_prepared": 89,
+      "leftover_quantity": 49
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Samosa",
+      "actual": 48.0,
+      "predicted": 45.17,
+      "quantity_prepared": 87,
+      "leftover_quantity": 39
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Tea",
+      "actual": 93.0,
+      "predicted": 99.45,
+      "quantity_prepared": 138,
+      "leftover_quantity": 45
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Veg Biryani",
+      "actual": 26.0,
+      "predicted": 30.84,
+      "quantity_prepared": 58,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-10-24",
+      "food_item": "Veg Meals",
+      "actual": 66.0,
+      "predicted": 59.81,
+      "quantity_prepared": 94,
+      "leftover_quantity": 28
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Chapati",
+      "actual": 71.0,
+      "predicted": 82.79,
+      "quantity_prepared": 83,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Chicken Biryani",
+      "actual": 136.0,
+      "predicted": 122.3,
+      "quantity_prepared": 155,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Coffee",
+      "actual": 101.0,
+      "predicted": 112.85,
+      "quantity_prepared": 101,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Dosa",
+      "actual": 75.0,
+      "predicted": 58.01,
+      "quantity_prepared": 75,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Idli",
+      "actual": 81.0,
+      "predicted": 75.36,
+      "quantity_prepared": 85,
+      "leftover_quantity": 4
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Parotta",
+      "actual": 64.0,
+      "predicted": 84.7,
+      "quantity_prepared": 82,
+      "leftover_quantity": 18
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Samosa",
+      "actual": 67.0,
+      "predicted": 61.69,
+      "quantity_prepared": 67,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Sandwich",
+      "actual": 66.0,
+      "predicted": 69.14,
+      "quantity_prepared": 79,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Tea",
+      "actual": 154.0,
+      "predicted": 142.52,
+      "quantity_prepared": 154,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-26",
+      "food_item": "Veg Meals",
+      "actual": 89.0,
+      "predicted": 89.62,
+      "quantity_prepared": 89,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 77.73,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Coffee",
+      "actual": 98.0,
+      "predicted": 102.98,
+      "quantity_prepared": 98,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Dosa",
+      "actual": 58.0,
+      "predicted": 57.74,
+      "quantity_prepared": 58,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Fried Rice",
+      "actual": 68.0,
+      "predicted": 63.45,
+      "quantity_prepared": 68,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Idli",
+      "actual": 74.0,
+      "predicted": 69.66,
+      "quantity_prepared": 74,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Samosa",
+      "actual": 59.0,
+      "predicted": 68.41,
+      "quantity_prepared": 59,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Sandwich",
+      "actual": 70.0,
+      "predicted": 69.36,
+      "quantity_prepared": 98,
+      "leftover_quantity": 28
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Tea",
+      "actual": 119.0,
+      "predicted": 138.49,
+      "quantity_prepared": 119,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Veg Biryani",
+      "actual": 41.0,
+      "predicted": 50.58,
+      "quantity_prepared": 41,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-27",
+      "food_item": "Veg Meals",
+      "actual": 84.0,
+      "predicted": 86.47,
+      "quantity_prepared": 84,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Chapati",
+      "actual": 88.0,
+      "predicted": 81.71,
+      "quantity_prepared": 96,
+      "leftover_quantity": 8
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Chicken Biryani",
+      "actual": 127.0,
+      "predicted": 129.27,
+      "quantity_prepared": 152,
+      "leftover_quantity": 25
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Coffee",
+      "actual": 113.0,
+      "predicted": 111.83,
+      "quantity_prepared": 113,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Dosa",
+      "actual": 51.0,
+      "predicted": 65.96,
+      "quantity_prepared": 51,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Idli",
+      "actual": 96.0,
+      "predicted": 84.7,
+      "quantity_prepared": 103,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Parotta",
+      "actual": 78.0,
+      "predicted": 85.9,
+      "quantity_prepared": 100,
+      "leftover_quantity": 22
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Samosa",
+      "actual": 69.0,
+      "predicted": 66.77,
+      "quantity_prepared": 69,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Sandwich",
+      "actual": 81.0,
+      "predicted": 69.5,
+      "quantity_prepared": 94,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Tea",
+      "actual": 143.0,
+      "predicted": 142.44,
+      "quantity_prepared": 143,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-28",
+      "food_item": "Veg Meals",
+      "actual": 91.0,
+      "predicted": 96.01,
+      "quantity_prepared": 91,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 85.15,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Coffee",
+      "actual": 143.0,
+      "predicted": 126.91,
+      "quantity_prepared": 143,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Dosa",
+      "actual": 77.0,
+      "predicted": 69.59,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Fried Rice",
+      "actual": 60.0,
+      "predicted": 68.19,
+      "quantity_prepared": 60,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Idli",
+      "actual": 112.0,
+      "predicted": 93.72,
+      "quantity_prepared": 112,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Samosa",
+      "actual": 94.0,
+      "predicted": 86.67,
+      "quantity_prepared": 94,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Sandwich",
+      "actual": 78.0,
+      "predicted": 71.49,
+      "quantity_prepared": 78,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Tea",
+      "actual": 181.0,
+      "predicted": 160.78,
+      "quantity_prepared": 181,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Veg Biryani",
+      "actual": 54.0,
+      "predicted": 50.38,
+      "quantity_prepared": 54,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-29",
+      "food_item": "Veg Meals",
+      "actual": 101.0,
+      "predicted": 104.88,
+      "quantity_prepared": 101,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 84.84,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Chicken Biryani",
+      "actual": 124.0,
+      "predicted": 131.22,
+      "quantity_prepared": 129,
+      "leftover_quantity": 5
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Coffee",
+      "actual": 130.0,
+      "predicted": 132.06,
+      "quantity_prepared": 130,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Dosa",
+      "actual": 75.0,
+      "predicted": 72.29,
+      "quantity_prepared": 75,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Idli",
+      "actual": 113.0,
+      "predicted": 95.67,
+      "quantity_prepared": 113,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Parotta",
+      "actual": 82.0,
+      "predicted": 87.15,
+      "quantity_prepared": 82,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Samosa",
+      "actual": 74.0,
+      "predicted": 85.06,
+      "quantity_prepared": 74,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Sandwich",
+      "actual": 63.0,
+      "predicted": 70.46,
+      "quantity_prepared": 80,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Tea",
+      "actual": 167.0,
+      "predicted": 167.18,
+      "quantity_prepared": 167,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-30",
+      "food_item": "Veg Meals",
+      "actual": 108.0,
+      "predicted": 106.35,
+      "quantity_prepared": 108,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Chapati",
+      "actual": 28.0,
+      "predicted": 39.92,
+      "quantity_prepared": 81,
+      "leftover_quantity": 53
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Chicken Biryani",
+      "actual": 72.0,
+      "predicted": 67.97,
+      "quantity_prepared": 133,
+      "leftover_quantity": 61
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Coffee",
+      "actual": 67.0,
+      "predicted": 78.51,
+      "quantity_prepared": 119,
+      "leftover_quantity": 52
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Dosa",
+      "actual": 41.0,
+      "predicted": 48.32,
+      "quantity_prepared": 81,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Fried Rice",
+      "actual": 39.0,
+      "predicted": 34.22,
+      "quantity_prepared": 56,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Idli",
+      "actual": 50.0,
+      "predicted": 51.99,
+      "quantity_prepared": 109,
+      "leftover_quantity": 59
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Samosa",
+      "actual": 49.0,
+      "predicted": 45.6,
+      "quantity_prepared": 90,
+      "leftover_quantity": 41
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Tea",
+      "actual": 100.0,
+      "predicted": 102.26,
+      "quantity_prepared": 180,
+      "leftover_quantity": 80
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Veg Biryani",
+      "actual": 32.0,
+      "predicted": 43.03,
+      "quantity_prepared": 53,
+      "leftover_quantity": 21
+    },
+    {
+      "date": "2026-10-31",
+      "food_item": "Veg Meals",
+      "actual": 74.0,
+      "predicted": 63.48,
+      "quantity_prepared": 93,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Chapati",
+      "actual": 90.0,
+      "predicted": 79.09,
+      "quantity_prepared": 90,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Chicken Biryani",
+      "actual": 120.0,
+      "predicted": 121.22,
+      "quantity_prepared": 120,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Coffee",
+      "actual": 144.0,
+      "predicted": 124.86,
+      "quantity_prepared": 149,
+      "leftover_quantity": 5
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Dosa",
+      "actual": 65.0,
+      "predicted": 67.72,
+      "quantity_prepared": 65,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Idli",
+      "actual": 106.0,
+      "predicted": 96.88,
+      "quantity_prepared": 106,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Parotta",
+      "actual": 79.0,
+      "predicted": 83.38,
+      "quantity_prepared": 91,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Samosa",
+      "actual": 90.0,
+      "predicted": 77.61,
+      "quantity_prepared": 90,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Sandwich",
+      "actual": 65.0,
+      "predicted": 65.48,
+      "quantity_prepared": 98,
+      "leftover_quantity": 33
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Tea",
+      "actual": 201.0,
+      "predicted": 153.39,
+      "quantity_prepared": 201,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-02",
+      "food_item": "Veg Meals",
+      "actual": 101.0,
+      "predicted": 97.22,
+      "quantity_prepared": 101,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 87.68,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Coffee",
+      "actual": 142.0,
+      "predicted": 132.12,
+      "quantity_prepared": 142,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Dosa",
+      "actual": 77.0,
+      "predicted": 69.96,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Fried Rice",
+      "actual": 67.0,
+      "predicted": 70.05,
+      "quantity_prepared": 67,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Idli",
+      "actual": 109.0,
+      "predicted": 105.86,
+      "quantity_prepared": 109,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Samosa",
+      "actual": 95.0,
+      "predicted": 89.49,
+      "quantity_prepared": 95,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Sandwich",
+      "actual": 72.0,
+      "predicted": 69.82,
+      "quantity_prepared": 92,
+      "leftover_quantity": 20
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Tea",
+      "actual": 190.0,
+      "predicted": 185.97,
+      "quantity_prepared": 190,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Veg Biryani",
+      "actual": 58.0,
+      "predicted": 60.69,
+      "quantity_prepared": 58,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-03",
+      "food_item": "Veg Meals",
+      "actual": 113.0,
+      "predicted": 109.72,
+      "quantity_prepared": 113,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 72.32,
+      "quantity_prepared": 94,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Chicken Biryani",
+      "actual": 113.0,
+      "predicted": 95.79,
+      "quantity_prepared": 147,
+      "leftover_quantity": 34
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Coffee",
+      "actual": 130.0,
+      "predicted": 112.48,
+      "quantity_prepared": 162,
+      "leftover_quantity": 32
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Dosa",
+      "actual": 86.0,
+      "predicted": 55.74,
+      "quantity_prepared": 86,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Idli",
+      "actual": 93.0,
+      "predicted": 96.92,
+      "quantity_prepared": 119,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Parotta",
+      "actual": 49.0,
+      "predicted": 70.35,
+      "quantity_prepared": 102,
+      "leftover_quantity": 53
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Samosa",
+      "actual": 84.0,
+      "predicted": 85.46,
+      "quantity_prepared": 105,
+      "leftover_quantity": 21
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Sandwich",
+      "actual": 55.0,
+      "predicted": 63.7,
+      "quantity_prepared": 76,
+      "leftover_quantity": 21
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Tea",
+      "actual": 204.0,
+      "predicted": 182.67,
+      "quantity_prepared": 215,
+      "leftover_quantity": 11
+    },
+    {
+      "date": "2026-11-04",
+      "food_item": "Veg Meals",
+      "actual": 114.0,
+      "predicted": 98.69,
+      "quantity_prepared": 114,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-05",
+      "food_item": "Coffee",
+      "actual": 29.0,
+      "predicted": 25.49,
+      "quantity_prepared": 59,
+      "leftover_quantity": 30
+    },
+    {
+      "date": "2026-11-05",
+      "food_item": "Dosa",
+      "actual": 19.0,
+      "predicted": 18.03,
+      "quantity_prepared": 22,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-11-05",
+      "food_item": "Idli",
+      "actual": 18.0,
+      "predicted": 18.09,
+      "quantity_prepared": 38,
+      "leftover_quantity": 20
+    },
+    {
+      "date": "2026-11-05",
+      "food_item": "Samosa",
+      "actual": 19.0,
+      "predicted": 18.13,
+      "quantity_prepared": 27,
+      "leftover_quantity": 8
+    },
+    {
+      "date": "2026-11-05",
+      "food_item": "Tea",
+      "actual": 32.0,
+      "predicted": 33.18,
+      "quantity_prepared": 103,
+      "leftover_quantity": 71
+    },
+    {
+      "date": "2026-11-05",
+      "food_item": "Veg Meals",
+      "actual": 31.0,
+      "predicted": 19.47,
+      "quantity_prepared": 43,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 78.11,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Chicken Biryani",
+      "actual": 128.0,
+      "predicted": 116.73,
+      "quantity_prepared": 130,
+      "leftover_quantity": 2
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Coffee",
+      "actual": 111.0,
+      "predicted": 122.04,
+      "quantity_prepared": 111,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Dosa",
+      "actual": 66.0,
+      "predicted": 33.59,
+      "quantity_prepared": 66,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Idli",
+      "actual": 89.0,
+      "predicted": 92.08,
+      "quantity_prepared": 89,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Parotta",
+      "actual": 79.0,
+      "predicted": 79.01,
+      "quantity_prepared": 95,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Samosa",
+      "actual": 82.0,
+      "predicted": 63.7,
+      "quantity_prepared": 82,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Sandwich",
+      "actual": 73.0,
+      "predicted": 61.2,
+      "quantity_prepared": 85,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Tea",
+      "actual": 182.0,
+      "predicted": 153.02,
+      "quantity_prepared": 182,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-06",
+      "food_item": "Veg Meals",
+      "actual": 123.0,
+      "predicted": 96.96,
+      "quantity_prepared": 127,
+      "leftover_quantity": 4
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Chapati",
+      "actual": 36.0,
+      "predicted": 36.67,
+      "quantity_prepared": 76,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Chicken Biryani",
+      "actual": 50.0,
+      "predicted": 64.09,
+      "quantity_prepared": 144,
+      "leftover_quantity": 94
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Coffee",
+      "actual": 69.0,
+      "predicted": 76.7,
+      "quantity_prepared": 138,
+      "leftover_quantity": 69
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Dosa",
+      "actual": 34.0,
+      "predicted": 44.22,
+      "quantity_prepared": 74,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Fried Rice",
+      "actual": 32.0,
+      "predicted": 31.19,
+      "quantity_prepared": 72,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Idli",
+      "actual": 49.0,
+      "predicted": 46.65,
+      "quantity_prepared": 99,
+      "leftover_quantity": 50
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Samosa",
+      "actual": 52.0,
+      "predicted": 44.63,
+      "quantity_prepared": 74,
+      "leftover_quantity": 22
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Tea",
+      "actual": 100.0,
+      "predicted": 97.38,
+      "quantity_prepared": 190,
+      "leftover_quantity": 90
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Veg Biryani",
+      "actual": 25.0,
+      "predicted": 26.67,
+      "quantity_prepared": 55,
+      "leftover_quantity": 30
+    },
+    {
+      "date": "2026-11-07",
+      "food_item": "Veg Meals",
+      "actual": 56.0,
+      "predicted": 67.22,
+      "quantity_prepared": 98,
+      "leftover_quantity": 42
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Chapati",
+      "actual": 67.0,
+      "predicted": 82.05,
+      "quantity_prepared": 72,
+      "leftover_quantity": 5
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Chicken Biryani",
+      "actual": 123.0,
+      "predicted": 109.71,
+      "quantity_prepared": 123,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Coffee",
+      "actual": 134.0,
+      "predicted": 117.33,
+      "quantity_prepared": 134,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Dosa",
+      "actual": 72.0,
+      "predicted": 61.67,
+      "quantity_prepared": 72,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Idli",
+      "actual": 96.0,
+      "predicted": 88.8,
+      "quantity_prepared": 96,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Parotta",
+      "actual": 70.0,
+      "predicted": 77.86,
+      "quantity_prepared": 87,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Samosa",
+      "actual": 77.0,
+      "predicted": 83.44,
+      "quantity_prepared": 77,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Sandwich",
+      "actual": 61.0,
+      "predicted": 63.65,
+      "quantity_prepared": 75,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Tea",
+      "actual": 192.0,
+      "predicted": 176.37,
+      "quantity_prepared": 192,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-09",
+      "food_item": "Veg Meals",
+      "actual": 103.0,
+      "predicted": 95.65,
+      "quantity_prepared": 103,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Chapati",
+      "actual": 83.0,
+      "predicted": 75.46,
+      "quantity_prepared": 87,
+      "leftover_quantity": 4
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Coffee",
+      "actual": 140.0,
+      "predicted": 120.55,
+      "quantity_prepared": 140,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Dosa",
+      "actual": 64.0,
+      "predicted": 68.93,
+      "quantity_prepared": 64,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Fried Rice",
+      "actual": 73.0,
+      "predicted": 64.67,
+      "quantity_prepared": 73,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Idli",
+      "actual": 99.0,
+      "predicted": 89.17,
+      "quantity_prepared": 99,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Samosa",
+      "actual": 89.0,
+      "predicted": 81.06,
+      "quantity_prepared": 89,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Sandwich",
+      "actual": 75.0,
+      "predicted": 63.49,
+      "quantity_prepared": 75,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Tea",
+      "actual": 167.0,
+      "predicted": 156.9,
+      "quantity_prepared": 167,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Veg Biryani",
+      "actual": 41.0,
+      "predicted": 50.76,
+      "quantity_prepared": 41,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-10",
+      "food_item": "Veg Meals",
+      "actual": 114.0,
+      "predicted": 101.95,
+      "quantity_prepared": 114,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Chapati",
+      "actual": 76.0,
+      "predicted": 77.87,
+      "quantity_prepared": 93,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Chicken Biryani",
+      "actual": 133.0,
+      "predicted": 113.65,
+      "quantity_prepared": 133,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Coffee",
+      "actual": 137.0,
+      "predicted": 119.56,
+      "quantity_prepared": 137,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Dosa",
+      "actual": 66.0,
+      "predicted": 70.39,
+      "quantity_prepared": 66,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Idli",
+      "actual": 97.0,
+      "predicted": 91.57,
+      "quantity_prepared": 97,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Parotta",
+      "actual": 80.0,
+      "predicted": 78.99,
+      "quantity_prepared": 80,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Samosa",
+      "actual": 76.0,
+      "predicted": 79.7,
+      "quantity_prepared": 76,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Sandwich",
+      "actual": 67.0,
+      "predicted": 69.55,
+      "quantity_prepared": 86,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Tea",
+      "actual": 197.0,
+      "predicted": 156.1,
+      "quantity_prepared": 197,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-11",
+      "food_item": "Veg Meals",
+      "actual": 102.0,
+      "predicted": 102.89,
+      "quantity_prepared": 102,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Chapati",
+      "actual": 74.0,
+      "predicted": 75.57,
+      "quantity_prepared": 83,
+      "leftover_quantity": 9
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Coffee",
+      "actual": 126.0,
+      "predicted": 118.87,
+      "quantity_prepared": 126,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Dosa",
+      "actual": 62.0,
+      "predicted": 64.57,
+      "quantity_prepared": 62,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Fried Rice",
+      "actual": 69.0,
+      "predicted": 63.18,
+      "quantity_prepared": 79,
+      "leftover_quantity": 10
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Idli",
+      "actual": 94.0,
+      "predicted": 86.41,
+      "quantity_prepared": 94,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Samosa",
+      "actual": 70.0,
+      "predicted": 77.4,
+      "quantity_prepared": 70,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Sandwich",
+      "actual": 62.0,
+      "predicted": 66.16,
+      "quantity_prepared": 88,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Tea",
+      "actual": 172.0,
+      "predicted": 153.09,
+      "quantity_prepared": 172,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Veg Biryani",
+      "actual": 46.0,
+      "predicted": 42.34,
+      "quantity_prepared": 46,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-12",
+      "food_item": "Veg Meals",
+      "actual": 113.0,
+      "predicted": 97.5,
+      "quantity_prepared": 113,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Chapati",
+      "actual": 90.0,
+      "predicted": 71.31,
+      "quantity_prepared": 90,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Chicken Biryani",
+      "actual": 110.0,
+      "predicted": 117.13,
+      "quantity_prepared": 137,
+      "leftover_quantity": 27
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Coffee",
+      "actual": 128.0,
+      "predicted": 130.04,
+      "quantity_prepared": 128,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Dosa",
+      "actual": 86.0,
+      "predicted": 55.37,
+      "quantity_prepared": 86,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Idli",
+      "actual": 85.0,
+      "predicted": 94.0,
+      "quantity_prepared": 90,
+      "leftover_quantity": 5
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Parotta",
+      "actual": 81.0,
+      "predicted": 77.06,
+      "quantity_prepared": 89,
+      "leftover_quantity": 8
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Samosa",
+      "actual": 104.0,
+      "predicted": 82.22,
+      "quantity_prepared": 104,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Sandwich",
+      "actual": 68.0,
+      "predicted": 60.42,
+      "quantity_prepared": 74,
+      "leftover_quantity": 6
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Tea",
+      "actual": 182.0,
+      "predicted": 185.11,
+      "quantity_prepared": 182,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-13",
+      "food_item": "Veg Meals",
+      "actual": 114.0,
+      "predicted": 107.54,
+      "quantity_prepared": 114,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Chapati",
+      "actual": 43.0,
+      "predicted": 41.23,
+      "quantity_prepared": 69,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Chicken Biryani",
+      "actual": 64.0,
+      "predicted": 66.55,
+      "quantity_prepared": 120,
+      "leftover_quantity": 56
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Coffee",
+      "actual": 62.0,
+      "predicted": 76.04,
+      "quantity_prepared": 142,
+      "leftover_quantity": 80
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Dosa",
+      "actual": 42.0,
+      "predicted": 47.65,
+      "quantity_prepared": 71,
+      "leftover_quantity": 29
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Fried Rice",
+      "actual": 31.0,
+      "predicted": 33.86,
+      "quantity_prepared": 64,
+      "leftover_quantity": 33
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Idli",
+      "actual": 50.0,
+      "predicted": 48.68,
+      "quantity_prepared": 103,
+      "leftover_quantity": 53
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Samosa",
+      "actual": 46.0,
+      "predicted": 46.4,
+      "quantity_prepared": 86,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Tea",
+      "actual": 90.0,
+      "predicted": 91.04,
+      "quantity_prepared": 223,
+      "leftover_quantity": 133
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Veg Biryani",
+      "actual": 27.0,
+      "predicted": 32.67,
+      "quantity_prepared": 54,
+      "leftover_quantity": 27
+    },
+    {
+      "date": "2026-11-14",
+      "food_item": "Veg Meals",
+      "actual": 87.0,
+      "predicted": 67.46,
+      "quantity_prepared": 139,
+      "leftover_quantity": 52
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Chapati",
+      "actual": 89.0,
+      "predicted": 85.38,
+      "quantity_prepared": 89,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Chicken Biryani",
+      "actual": 104.0,
+      "predicted": 120.1,
+      "quantity_prepared": 104,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Coffee",
+      "actual": 140.0,
+      "predicted": 137.14,
+      "quantity_prepared": 140,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Dosa",
+      "actual": 81.0,
+      "predicted": 78.1,
+      "quantity_prepared": 81,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Idli",
+      "actual": 109.0,
+      "predicted": 102.74,
+      "quantity_prepared": 109,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Parotta",
+      "actual": 81.0,
+      "predicted": 87.99,
+      "quantity_prepared": 92,
+      "leftover_quantity": 11
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Samosa",
+      "actual": 98.0,
+      "predicted": 90.13,
+      "quantity_prepared": 98,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Sandwich",
+      "actual": 73.0,
+      "predicted": 66.46,
+      "quantity_prepared": 73,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Tea",
+      "actual": 194.0,
+      "predicted": 183.39,
+      "quantity_prepared": 194,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-16",
+      "food_item": "Veg Meals",
+      "actual": 118.0,
+      "predicted": 129.17,
+      "quantity_prepared": 118,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Chapati",
+      "actual": 77.0,
+      "predicted": 91.22,
+      "quantity_prepared": 94,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Coffee",
+      "actual": 139.0,
+      "predicted": 138.13,
+      "quantity_prepared": 154,
+      "leftover_quantity": 15
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Dosa",
+      "actual": 82.0,
+      "predicted": 78.36,
+      "quantity_prepared": 95,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Fried Rice",
+      "actual": 78.0,
+      "predicted": 67.67,
+      "quantity_prepared": 78,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Idli",
+      "actual": 100.0,
+      "predicted": 113.01,
+      "quantity_prepared": 106,
+      "leftover_quantity": 6
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Samosa",
+      "actual": 96.0,
+      "predicted": 99.78,
+      "quantity_prepared": 113,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Sandwich",
+      "actual": 59.0,
+      "predicted": 71.19,
+      "quantity_prepared": 85,
+      "leftover_quantity": 26
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Tea",
+      "actual": 202.0,
+      "predicted": 201.63,
+      "quantity_prepared": 205,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Veg Biryani",
+      "actual": 48.0,
+      "predicted": 53.24,
+      "quantity_prepared": 48,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-17",
+      "food_item": "Veg Meals",
+      "actual": 134.0,
+      "predicted": 141.09,
+      "quantity_prepared": 140,
+      "leftover_quantity": 6
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Chapati",
+      "actual": 79.0,
+      "predicted": 89.71,
+      "quantity_prepared": 130,
+      "leftover_quantity": 51
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Chicken Biryani",
+      "actual": 104.0,
+      "predicted": 122.75,
+      "quantity_prepared": 104,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Coffee",
+      "actual": 153.0,
+      "predicted": 137.07,
+      "quantity_prepared": 176,
+      "leftover_quantity": 23
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Dosa",
+      "actual": 90.0,
+      "predicted": 87.83,
+      "quantity_prepared": 90,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Idli",
+      "actual": 97.0,
+      "predicted": 112.86,
+      "quantity_prepared": 137,
+      "leftover_quantity": 40
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Parotta",
+      "actual": 73.0,
+      "predicted": 97.01,
+      "quantity_prepared": 85,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Samosa",
+      "actual": 102.0,
+      "predicted": 101.77,
+      "quantity_prepared": 115,
+      "leftover_quantity": 13
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Sandwich",
+      "actual": 74.0,
+      "predicted": 71.25,
+      "quantity_prepared": 92,
+      "leftover_quantity": 18
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Tea",
+      "actual": 194.0,
+      "predicted": 207.57,
+      "quantity_prepared": 194,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-18",
+      "food_item": "Veg Meals",
+      "actual": 128.0,
+      "predicted": 141.09,
+      "quantity_prepared": 128,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Chapati",
+      "actual": 68.0,
+      "predicted": 84.39,
+      "quantity_prepared": 107,
+      "leftover_quantity": 39
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Coffee",
+      "actual": 135.0,
+      "predicted": 143.93,
+      "quantity_prepared": 179,
+      "leftover_quantity": 44
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Dosa",
+      "actual": 83.0,
+      "predicted": 84.31,
+      "quantity_prepared": 91,
+      "leftover_quantity": 8
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Fried Rice",
+      "actual": 69.0,
+      "predicted": 68.71,
+      "quantity_prepared": 85,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Idli",
+      "actual": 80.0,
+      "predicted": 105.11,
+      "quantity_prepared": 117,
+      "leftover_quantity": 37
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Samosa",
+      "actual": 83.0,
+      "predicted": 103.42,
+      "quantity_prepared": 120,
+      "leftover_quantity": 37
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Sandwich",
+      "actual": 53.0,
+      "predicted": 66.71,
+      "quantity_prepared": 99,
+      "leftover_quantity": 46
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Tea",
+      "actual": 185.0,
+      "predicted": 194.28,
+      "quantity_prepared": 204,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Veg Biryani",
+      "actual": 57.0,
+      "predicted": 55.52,
+      "quantity_prepared": 57,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-19",
+      "food_item": "Veg Meals",
+      "actual": 96.0,
+      "predicted": 137.69,
+      "quantity_prepared": 129,
+      "leftover_quantity": 33
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Chapati",
+      "actual": 87.0,
+      "predicted": 73.58,
+      "quantity_prepared": 112,
+      "leftover_quantity": 25
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Chicken Biryani",
+      "actual": 112.0,
+      "predicted": 96.75,
+      "quantity_prepared": 126,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Coffee",
+      "actual": 170.0,
+      "predicted": 122.69,
+      "quantity_prepared": 170,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Dosa",
+      "actual": 74.0,
+      "predicted": 80.99,
+      "quantity_prepared": 124,
+      "leftover_quantity": 50
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Idli",
+      "actual": 89.0,
+      "predicted": 90.89,
+      "quantity_prepared": 135,
+      "leftover_quantity": 46
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Parotta",
+      "actual": 68.0,
+      "predicted": 72.77,
+      "quantity_prepared": 124,
+      "leftover_quantity": 56
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Samosa",
+      "actual": 100.0,
+      "predicted": 91.93,
+      "quantity_prepared": 108,
+      "leftover_quantity": 8
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Sandwich",
+      "actual": 46.0,
+      "predicted": 57.49,
+      "quantity_prepared": 87,
+      "leftover_quantity": 41
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Tea",
+      "actual": 211.0,
+      "predicted": 201.99,
+      "quantity_prepared": 211,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-20",
+      "food_item": "Veg Meals",
+      "actual": 119.0,
+      "predicted": 111.09,
+      "quantity_prepared": 187,
+      "leftover_quantity": 68
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Chapati",
+      "actual": 36.0,
+      "predicted": 38.5,
+      "quantity_prepared": 84,
+      "leftover_quantity": 48
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Chicken Biryani",
+      "actual": 62.0,
+      "predicted": 56.76,
+      "quantity_prepared": 125,
+      "leftover_quantity": 63
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Coffee",
+      "actual": 61.0,
+      "predicted": 79.88,
+      "quantity_prepared": 186,
+      "leftover_quantity": 125
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Dosa",
+      "actual": 36.0,
+      "predicted": 39.41,
+      "quantity_prepared": 90,
+      "leftover_quantity": 54
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Fried Rice",
+      "actual": 29.0,
+      "predicted": 33.9,
+      "quantity_prepared": 87,
+      "leftover_quantity": 58
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Idli",
+      "actual": 48.0,
+      "predicted": 50.14,
+      "quantity_prepared": 118,
+      "leftover_quantity": 70
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Samosa",
+      "actual": 56.0,
+      "predicted": 53.99,
+      "quantity_prepared": 118,
+      "leftover_quantity": 62
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Tea",
+      "actual": 100.0,
+      "predicted": 98.9,
+      "quantity_prepared": 238,
+      "leftover_quantity": 138
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Veg Biryani",
+      "actual": 26.0,
+      "predicted": 28.13,
+      "quantity_prepared": 51,
+      "leftover_quantity": 25
+    },
+    {
+      "date": "2026-11-21",
+      "food_item": "Veg Meals",
+      "actual": 56.0,
+      "predicted": 64.11,
+      "quantity_prepared": 149,
+      "leftover_quantity": 93
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Chapati",
+      "actual": 97.0,
+      "predicted": 86.25,
+      "quantity_prepared": 106,
+      "leftover_quantity": 9
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Chicken Biryani",
+      "actual": 131.0,
+      "predicted": 110.45,
+      "quantity_prepared": 131,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Coffee",
+      "actual": 177.0,
+      "predicted": 143.57,
+      "quantity_prepared": 177,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Dosa",
+      "actual": 86.0,
+      "predicted": 87.95,
+      "quantity_prepared": 92,
+      "leftover_quantity": 6
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Idli",
+      "actual": 102.0,
+      "predicted": 103.75,
+      "quantity_prepared": 102,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Parotta",
+      "actual": 78.0,
+      "predicted": 85.65,
+      "quantity_prepared": 94,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Samosa",
+      "actual": 95.0,
+      "predicted": 103.4,
+      "quantity_prepared": 95,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Sandwich",
+      "actual": 73.0,
+      "predicted": 62.19,
+      "quantity_prepared": 76,
+      "leftover_quantity": 3
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Tea",
+      "actual": 193.0,
+      "predicted": 204.85,
+      "quantity_prepared": 193,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-23",
+      "food_item": "Veg Meals",
+      "actual": 120.0,
+      "predicted": 134.6,
+      "quantity_prepared": 120,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Chapati",
+      "actual": 83.0,
+      "predicted": 84.97,
+      "quantity_prepared": 83,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Coffee",
+      "actual": 149.0,
+      "predicted": 145.77,
+      "quantity_prepared": 183,
+      "leftover_quantity": 34
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Dosa",
+      "actual": 79.0,
+      "predicted": 89.14,
+      "quantity_prepared": 79,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Fried Rice",
+      "actual": 76.0,
+      "predicted": 41.46,
+      "quantity_prepared": 78,
+      "leftover_quantity": 2
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Idli",
+      "actual": 96.0,
+      "predicted": 100.13,
+      "quantity_prepared": 96,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Samosa",
+      "actual": 107.0,
+      "predicted": 99.96,
+      "quantity_prepared": 119,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Sandwich",
+      "actual": 71.0,
+      "predicted": 64.62,
+      "quantity_prepared": 88,
+      "leftover_quantity": 17
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Tea",
+      "actual": 215.0,
+      "predicted": 203.82,
+      "quantity_prepared": 227,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Veg Biryani",
+      "actual": 62.0,
+      "predicted": 50.93,
+      "quantity_prepared": 62,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-24",
+      "food_item": "Veg Meals",
+      "actual": 122.0,
+      "predicted": 136.2,
+      "quantity_prepared": 133,
+      "leftover_quantity": 11
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Chapati",
+      "actual": 78.0,
+      "predicted": 86.77,
+      "quantity_prepared": 78,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Chicken Biryani",
+      "actual": 117.0,
+      "predicted": 113.51,
+      "quantity_prepared": 117,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Coffee",
+      "actual": 193.0,
+      "predicted": 159.61,
+      "quantity_prepared": 193,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Dosa",
+      "actual": 74.0,
+      "predicted": 88.27,
+      "quantity_prepared": 74,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Idli",
+      "actual": 107.0,
+      "predicted": 98.93,
+      "quantity_prepared": 107,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Parotta",
+      "actual": 72.0,
+      "predicted": 85.04,
+      "quantity_prepared": 88,
+      "leftover_quantity": 16
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Samosa",
+      "actual": 95.0,
+      "predicted": 99.0,
+      "quantity_prepared": 95,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Sandwich",
+      "actual": 87.0,
+      "predicted": 65.22,
+      "quantity_prepared": 87,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Tea",
+      "actual": 221.0,
+      "predicted": 203.88,
+      "quantity_prepared": 243,
+      "leftover_quantity": 22
+    },
+    {
+      "date": "2026-11-25",
+      "food_item": "Veg Meals",
+      "actual": 120.0,
+      "predicted": 131.21,
+      "quantity_prepared": 120,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Chapati",
+      "actual": 73.0,
+      "predicted": 73.28,
+      "quantity_prepared": 101,
+      "leftover_quantity": 28
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Coffee",
+      "actual": 170.0,
+      "predicted": 147.0,
+      "quantity_prepared": 205,
+      "leftover_quantity": 35
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Dosa",
+      "actual": 85.0,
+      "predicted": 76.81,
+      "quantity_prepared": 95,
+      "leftover_quantity": 10
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Fried Rice",
+      "actual": 58.0,
+      "predicted": 45.65,
+      "quantity_prepared": 65,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Idli",
+      "actual": 85.0,
+      "predicted": 83.16,
+      "quantity_prepared": 108,
+      "leftover_quantity": 23
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Samosa",
+      "actual": 94.0,
+      "predicted": 85.18,
+      "quantity_prepared": 94,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Sandwich",
+      "actual": 65.0,
+      "predicted": 61.54,
+      "quantity_prepared": 74,
+      "leftover_quantity": 9
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Tea",
+      "actual": 227.0,
+      "predicted": 191.51,
+      "quantity_prepared": 254,
+      "leftover_quantity": 27
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Veg Biryani",
+      "actual": 57.0,
+      "predicted": 41.81,
+      "quantity_prepared": 57,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-26",
+      "food_item": "Veg Meals",
+      "actual": 107.0,
+      "predicted": 100.07,
+      "quantity_prepared": 129,
+      "leftover_quantity": 22
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Chapati",
+      "actual": 78.0,
+      "predicted": 90.9,
+      "quantity_prepared": 78,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Chicken Biryani",
+      "actual": 114.0,
+      "predicted": 122.52,
+      "quantity_prepared": 126,
+      "leftover_quantity": 12
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Coffee",
+      "actual": 181.0,
+      "predicted": 171.04,
+      "quantity_prepared": 181,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Dosa",
+      "actual": 82.0,
+      "predicted": 93.26,
+      "quantity_prepared": 82,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Idli",
+      "actual": 119.0,
+      "predicted": 107.53,
+      "quantity_prepared": 119,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Parotta",
+      "actual": 87.0,
+      "predicted": 89.1,
+      "quantity_prepared": 89,
+      "leftover_quantity": 2
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Samosa",
+      "actual": 95.0,
+      "predicted": 107.07,
+      "quantity_prepared": 95,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Sandwich",
+      "actual": 73.0,
+      "predicted": 72.42,
+      "quantity_prepared": 73,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Tea",
+      "actual": 207.0,
+      "predicted": 211.74,
+      "quantity_prepared": 207,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-27",
+      "food_item": "Veg Meals",
+      "actual": 142.0,
+      "predicted": 134.5,
+      "quantity_prepared": 142,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Chapati",
+      "actual": 43.0,
+      "predicted": 41.39,
+      "quantity_prepared": 85,
+      "leftover_quantity": 42
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Chicken Biryani",
+      "actual": 63.0,
+      "predicted": 68.75,
+      "quantity_prepared": 116,
+      "leftover_quantity": 53
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Coffee",
+      "actual": 69.0,
+      "predicted": 86.11,
+      "quantity_prepared": 193,
+      "leftover_quantity": 124
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Dosa",
+      "actual": 46.0,
+      "predicted": 44.47,
+      "quantity_prepared": 103,
+      "leftover_quantity": 57
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Fried Rice",
+      "actual": 37.0,
+      "predicted": 34.29,
+      "quantity_prepared": 68,
+      "leftover_quantity": 31
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Idli",
+      "actual": 44.0,
+      "predicted": 54.55,
+      "quantity_prepared": 119,
+      "leftover_quantity": 75
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Samosa",
+      "actual": 57.0,
+      "predicted": 51.96,
+      "quantity_prepared": 103,
+      "leftover_quantity": 46
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Tea",
+      "actual": 101.0,
+      "predicted": 101.12,
+      "quantity_prepared": 227,
+      "leftover_quantity": 126
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Veg Biryani",
+      "actual": 27.0,
+      "predicted": 32.03,
+      "quantity_prepared": 50,
+      "leftover_quantity": 23
+    },
+    {
+      "date": "2026-11-28",
+      "food_item": "Veg Meals",
+      "actual": 61.0,
+      "predicted": 67.48,
+      "quantity_prepared": 121,
+      "leftover_quantity": 60
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Chapati",
+      "actual": 67.0,
+      "predicted": 74.74,
+      "quantity_prepared": 86,
+      "leftover_quantity": 19
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Chicken Biryani",
+      "actual": 118.0,
+      "predicted": 96.88,
+      "quantity_prepared": 125,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Coffee",
+      "actual": 148.0,
+      "predicted": 157.56,
+      "quantity_prepared": 190,
+      "leftover_quantity": 42
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Dosa",
+      "actual": 83.0,
+      "predicted": 79.22,
+      "quantity_prepared": 83,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Idli",
+      "actual": 104.0,
+      "predicted": 86.51,
+      "quantity_prepared": 127,
+      "leftover_quantity": 23
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Parotta",
+      "actual": 55.0,
+      "predicted": 71.42,
+      "quantity_prepared": 100,
+      "leftover_quantity": 45
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Samosa",
+      "actual": 100.0,
+      "predicted": 87.62,
+      "quantity_prepared": 100,
+      "leftover_quantity": 0
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Sandwich",
+      "actual": 66.0,
+      "predicted": 65.11,
+      "quantity_prepared": 73,
+      "leftover_quantity": 7
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Tea",
+      "actual": 261.0,
+      "predicted": 191.1,
+      "quantity_prepared": 275,
+      "leftover_quantity": 14
+    },
+    {
+      "date": "2026-11-30",
+      "food_item": "Veg Meals",
+      "actual": 138.0,
+      "predicted": 95.01,
+      "quantity_prepared": 148,
+      "leftover_quantity": 10
+    }
+  ]
+}
